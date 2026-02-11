@@ -1,0 +1,7 @@
+# Logs and output files
+bt_recovery_log.txt
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
