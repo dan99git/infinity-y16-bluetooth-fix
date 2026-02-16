@@ -22,7 +22,7 @@
     
 .NOTES
     MUST RUN AS ADMINISTRATOR
-    GitHub: https://github.com/YOUR_USERNAME/infinity-y16-bluetooth-fix
+    GitHub: https://github.com/dan99git/infinity-y16-bluetooth-fix
     
     Tested on:
       - Infinity Y16 (FRR9R8BW-999-X3D)

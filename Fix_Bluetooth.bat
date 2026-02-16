@@ -6,7 +6,7 @@
 :: ============================================================
 :: 
 :: For: Infinity Y16 / Tongfang / Clevo laptops with MediaTek MT7922
-:: GitHub: https://github.com/YOUR_USERNAME/infinity-y16-bluetooth-fix
+:: GitHub: https://github.com/dan99git/infinity-y16-bluetooth-fix
 ::
 
 powershell -ExecutionPolicy Bypass -File "%~dp0BT_Recovery.ps1"

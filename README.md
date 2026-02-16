@@ -143,7 +143,10 @@ See [TECHNICAL.md](TECHNICAL.md) for the full reverse-engineering writeup, inclu
 |------|-------------|
 | [`Fix_Bluetooth.bat`](Fix_Bluetooth.bat) | Double-click launcher (requests admin) |
 | [`BT_Recovery.ps1`](BT_Recovery.ps1) | Main recovery script |
-| [`TECHNICAL.md`](TECHNICAL.md) | Full technical analysis |
+| [`TECHNICAL.md`](TECHNICAL.md) | Full technical analysis & reverse engineering |
+| [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md) | Scenario-based troubleshooting guide |
+| [`docs/AFFECTED-MODELS.md`](docs/AFFECTED-MODELS.md) | Full list of affected laptop brands & models |
+| [`CHANGELOG.md`](CHANGELOG.md) | Version history |
 
 ## FAQ
 
